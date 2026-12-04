@@ -19,6 +19,8 @@ The host needs Docker and an `amdgpu` kernel driver supporting ROCm 10.1 (no hos
 
 The [`stilldeadcode/radiance`](https://hub.docker.com/r/stilldeadcode/radiance) image bundles kernels for `gfx1201`, `gfx12-generic`, `gfx11-generic` and `gfx1151`:
 
+> **Qwen4-35B-A3B pre-built image (upstream `v2.4.1` + Qwen4 PR):** Pull `docker pull codeberg.org/rkcth/radiance:latest` (also tagged `:qwen4` and `:2.4.1-qwen4`) with ready-to-run `.rad` containers at [`rkcth/Qwen4-35B-A3B-Radiance-IQ8R`](https://huggingface.co/rkcth/Qwen4-35B-A3B-Radiance-IQ8R), [`rkcth/Qwen4-35B-A3B-Radiance-IQ4R-v4`](https://huggingface.co/rkcth/Qwen4-35B-A3B-Radiance-IQ4R-v4), and [`rkcth/Qwen4-35B-A3B-Radiance-IQ3R-v4`](https://huggingface.co/rkcth/Qwen4-35B-A3B-Radiance-IQ3R-v4).
+
 ```sh
 docker pull stilldeadcode/radiance
 git clone https://codeberg.org/StillDeadcode/radiance.git
